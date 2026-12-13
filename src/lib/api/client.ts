@@ -173,8 +173,9 @@ export async function apiGet<T>(
 export async function apiPost<T>(
   url: string,
   data?: unknown,
+  config?: AxiosRequestConfig,
 ): Promise<ApiSuccessResponse<T>> {
-  const resp = await apiClient.post<ApiSuccessResponse<T>>(url, data);
+  const resp = await apiClient.post<ApiSuccessResponse<T>>(url, data, config);
   return resp.data;
 }
 

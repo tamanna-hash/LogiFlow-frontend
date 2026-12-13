@@ -17,27 +17,37 @@ import { formatDate, formatCurrency } from "@/lib/utils";
 import { PieChart, Pie, Cell, Legend, Tooltip, ResponsiveContainer } from "recharts";
 import { FadeIn, SlideUp, StaggerContainer, StaggerItem } from "@/components/animations";
 
-const COLORS = ["#10b981", "#3b82f6", "#f59e0b", "#ef4444"];
+const COLORS = ["#10b981", "#3b82f6", "#f59e0b", "#8b5cf6", "#ef4444"];
 
 export function CustomerOverview() {
   const { user } = useAuthStore();
 
   // Separate queries for accurate counts by status
   const { data: allData,       isLoading: loadingAll, isError, refetch } = useShipments({ limit: 1 });
-  const { data: activeData }    = useShipments({ status: "IN_TRANSIT",   limit: 1 });
-  const { data: deliveredData } = useShipments({ status: "DELIVERED",    limit: 1 });
-  const { data: cancelledData } = useShipments({ status: "CANCELLED",    limit: 1 });
-  const { data: pendingData }   = useShipments({ status: "CREATED",      limit: 1 });
+  const { data: activeData,    isLoading: loadingActive }    = useShipments({ status: "IN_TRANSIT",   limit: 1 });
+  const { data: deliveredData, isLoading: loadingDelivered } = useShipments({ status: "DELIVERED",    limit: 1 });
+  const { data: cancelledData, isLoading: loadingCancelled } = useShipments({ status: "CANCELLED",    limit: 1 });
+  const { data: pendingData,   isLoading: loadingPending }   = useShipments({ status: "CREATED",      limit: 1 });
   const { data: recentData, isLoading: loadingRecent } = useShipments({ limit: 6, sortOrder: "desc" });
 
   const shipments = recentData?.shipments ?? [];
 
+  const totalAll       = allData?.meta?.total       ?? 0;
+  const totalDelivered = deliveredData?.meta?.total  ?? 0;
+  const totalInTransit = activeData?.meta?.total     ?? 0;
+  const totalPending   = pendingData?.meta?.total    ?? 0;
+  const totalCancelled = cancelledData?.meta?.total  ?? 0;
+  const totalProcessing = Math.max(0, totalAll - totalDelivered - totalInTransit - totalPending - totalCancelled);
+
   const donutData = [
-    { name: "Delivered",  value: deliveredData?.meta?.total ?? 0 },
-    { name: "In Transit", value: activeData?.meta?.total    ?? 0 },
-    { name: "Pending",    value: pendingData?.meta?.total   ?? 0 },
-    { name: "Cancelled",  value: cancelledData?.meta?.total ?? 0 },
+    { name: "Delivered",  value: totalDelivered  },
+    { name: "In Transit", value: totalInTransit  },
+    { name: "Pending",    value: totalPending    },
+    { name: "Processing", value: totalProcessing },
+    { name: "Cancelled",  value: totalCancelled  },
   ].filter(d => d.value > 0);
+
+  const loadingChart = loadingAll || loadingActive || loadingDelivered || loadingCancelled || loadingPending;
 
   const hour = new Date().getHours();
   const greeting = hour < 12 ? "Good Morning" : hour < 17 ? "Good Afternoon" : "Good Evening";
@@ -141,7 +151,7 @@ export function CustomerOverview() {
                 </ResponsiveContainer>
               ) : (
                 <div className="flex h-[220px] items-center justify-center text-sm text-muted-foreground">
-                  {loadingAll ? "Loading…" : "No shipments yet"}
+                  {loadingChart ? "Loading…" : "No shipments yet"}
                 </div>
               )}
             </CardContent>

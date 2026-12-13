@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import React, { useState } from "react";
 import { useSearchParams, useRouter, usePathname } from "next/navigation";
 import {
   ShieldAlert, AlertTriangle, CheckCircle2, HelpCircle, Activity, Search,
@@ -318,9 +318,8 @@ export function RiskDashboard({ canRefresh = false }: RiskDashboardProps) {
                         const primaryFactor = (a.factors as { code: string; evidence: string }[])[0];
 
                         return (
-                          <>
+                          <React.Fragment key={a.id}>
                             <tr
-                              key={a.id}
                               className="border-b last:border-0 hover:bg-muted/30 transition-colors"
                             >
                               <td className="px-4 py-3 font-mono text-xs font-semibold">
@@ -405,7 +404,7 @@ export function RiskDashboard({ canRefresh = false }: RiskDashboardProps) {
                                 </td>
                               </tr>
                             )}
-                          </>
+                          </React.Fragment>
                         );
                       })}
                     </tbody>

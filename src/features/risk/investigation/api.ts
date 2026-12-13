@@ -20,6 +20,7 @@ export async function investigateShipment(
   const resp = await apiPost<InvestigationReport>(
     AI_ENDPOINTS.investigate(params.shipmentId),
     { question: params.question },
+    { timeout: 90_000 }, // AI calls can take up to ~30s + retries; override the default 30s
   );
   return resp.data;
 }

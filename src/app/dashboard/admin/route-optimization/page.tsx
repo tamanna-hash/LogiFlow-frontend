@@ -29,7 +29,7 @@ export default function AdminRouteOptimizationPage() {
     <div className="space-y-6">
       <PageHeader
         title="Route Optimization"
-        description="Find the lowest-cost route between hubs using Dijkstra's algorithm."
+        description="Calculate the most cost-efficient path across the hub network."
       >
         <Button size="sm" variant="outline" asChild>
           <Link href="/dashboard/admin/routes">

@@ -26,7 +26,7 @@ export default function RouteOptimizationPage() {
     <div className="space-y-6">
       <PageHeader
         title="Route Optimization"
-        description="Find the lowest-cost route between hubs using Dijkstra's algorithm."
+        description="Calculate the most cost-efficient path across the hub network."
       />
 
       <Card>
