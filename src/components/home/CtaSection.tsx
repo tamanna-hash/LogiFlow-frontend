@@ -19,7 +19,7 @@ export function CtaSection() {
         </Badge>
         <h2 className="text-4xl sm:text-5xl font-extrabold leading-tight">
           The Fastest and Reliable<br />
-          <span className="text-primary">Courier Solutions</span>
+          <span className="text-primary">Rider Solutions</span>
         </h2>
         <p className="mt-6 text-sidebar-foreground/70 max-w-xl mx-auto leading-relaxed">
           Join thousands of customers who trust LogiFlow for their daily logistics needs across Bangladesh.

@@ -20,11 +20,11 @@ const FAQS = [
   },
   {
     q: "When can I request pickup?",
-    a: "Pickup can be requested after your payment is confirmed (status: COMPLETED). The shipment must be in CREATED status. Once you request pickup, operations staff will assign a courier.",
+    a: "Pickup can be requested after your payment is confirmed (status: COMPLETED). The shipment must be in CREATED status. Once you request pickup, operations staff will assign a rider.",
   },
   {
     q: "Can I cancel my shipment?",
-    a: "Yes, you can cancel a shipment while it is in CREATED or PICKUP_REQUESTED status. Once a courier is assigned and the shipment is picked up, cancellation is no longer available through the customer dashboard.",
+    a: "Yes, you can cancel a shipment while it is in CREATED or PICKUP_REQUESTED status. Once a rider is assigned and the shipment is picked up, cancellation is no longer available through the customer dashboard.",
   },
   {
     q: "What delivery types are available?",
@@ -35,8 +35,8 @@ const FAQS = [
     a: "After returning from bKash, the payment page polls the backend for up to 30 seconds. If the status remains pending, check your bKash transaction history. If the payment went through but the status is not updated, contact support with your tracking number and bKash transaction ID.",
   },
   {
-    q: "How do I become a courier?",
-    a: "Contact your administrator to have your account role changed to COURIER. Once assigned, you can use the Courier dashboard to accept and manage delivery assignments.",
+    q: "How do I become a rider?",
+    a: "Contact your administrator to have your account role changed to COURIER. Once assigned, you can use the Rider dashboard to accept and manage delivery assignments.",
   },
 ];
 

@@ -65,7 +65,7 @@ export default function HubOverviewPage() {
           <StatCard title="In Transit"             value={(inTransitData?.meta?.total        ?? 0).toLocaleString()} icon={<Truck className="size-5" />}          iconBg="bg-violet-500"  subtitle="Moving" />
         </StaggerItem>
         <StaggerItem>
-          <StatCard title="Available Couriers"     value={(availableCouriers?.meta?.total    ?? 0).toLocaleString()} icon={<CheckCircle className="size-5" />}    iconBg="bg-emerald-500" subtitle={`of ${couriersData?.meta?.total ?? 0} total`} />
+          <StatCard title="Available Riders"     value={(availableCouriers?.meta?.total    ?? 0).toLocaleString()} icon={<CheckCircle className="size-5" />}    iconBg="bg-emerald-500" subtitle={`of ${couriersData?.meta?.total ?? 0} total`} />
         </StaggerItem>
       </StaggerContainer>
 
@@ -115,7 +115,7 @@ export default function HubOverviewPage() {
             <CardContent className="grid grid-cols-2 gap-3">
               {[
                 { label: "Hub Shipments",  desc: "View & manage shipments",    icon: <Package className="size-4" />,   href: "/dashboard/hub/shipments",  bg: "bg-blue-500/10 text-blue-600 dark:text-blue-400" },
-                { label: "Couriers",       desc: "Manage courier availability", icon: <Truck className="size-4" />,    href: "/dashboard/hub/couriers",   bg: "bg-violet-500/10 text-violet-600 dark:text-violet-400" },
+                { label: "Riders",       desc: "Manage rider availability", icon: <Truck className="size-4" />,    href: "/dashboard/hub/couriers",   bg: "bg-violet-500/10 text-violet-600 dark:text-violet-400" },
                 { label: "Transfers",      desc: "Inbound & outbound",          icon: <MapPin className="size-4" />,   href: "/dashboard/hub/transfers",  bg: "bg-amber-500/10 text-amber-600 dark:text-amber-400" },
                 { label: "Profile",        desc: "Account settings",            icon: <CheckCircle className="size-4" />, href: "/dashboard/hub/profile", bg: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400" },
               ].map((a) => (

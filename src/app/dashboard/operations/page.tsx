@@ -71,7 +71,7 @@ export default function OperationsOverviewPage() {
           <StatCard title="Delivery Failed"  value={(failedData?.meta?.total     ?? 0).toLocaleString()} icon={<AlertCircle className="size-5" />}    iconBg="bg-red-500"     trend={{ value: "Need attention", up: false }} />
         </StaggerItem>
         <StaggerItem>
-          <StatCard title="Available Couriers" value={(availableCouriers?.meta?.total ?? 0).toLocaleString()} icon={<Truck className="size-5" />} iconBg="bg-amber-500"   subtitle={`of ${couriersData?.meta?.total ?? 0} total`} />
+          <StatCard title="Available Riders" value={(availableCouriers?.meta?.total ?? 0).toLocaleString()} icon={<Truck className="size-5" />} iconBg="bg-amber-500"   subtitle={`of ${couriersData?.meta?.total ?? 0} total`} />
         </StaggerItem>
       </StaggerContainer>
 
@@ -109,8 +109,8 @@ export default function OperationsOverviewPage() {
             <CardContent className="grid grid-cols-2 gap-3">
               {[
                 { label: "All Shipments",   desc: "Manage & update status",    icon: <Package className="size-4" />,       href: "/dashboard/operations/shipments",   bg: "bg-blue-500/10 text-blue-600 dark:text-blue-400" },
-                { label: "Assignments",     desc: "View courier assignments",  icon: <ClipboardList className="size-4" />, href: "/dashboard/operations/assignments", bg: "bg-violet-500/10 text-violet-600 dark:text-violet-400" },
-                { label: "Couriers",        desc: "Manage availability",       icon: <Truck className="size-4" />,         href: "/dashboard/operations/couriers",    bg: "bg-amber-500/10 text-amber-600 dark:text-amber-400" },
+                { label: "Assignments",     desc: "View rider assignments",  icon: <ClipboardList className="size-4" />, href: "/dashboard/operations/assignments", bg: "bg-violet-500/10 text-violet-600 dark:text-violet-400" },
+                { label: "Riders",        desc: "Manage availability",       icon: <Truck className="size-4" />,         href: "/dashboard/operations/couriers",    bg: "bg-amber-500/10 text-amber-600 dark:text-amber-400" },
                 { label: "Reports",         desc: "Operational analytics",     icon: <CheckCircle className="size-4" />,   href: "/dashboard/operations/reports",     bg: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400" },
               ].map((a) => (
                 <Link key={a.href} href={a.href} className="flex items-center gap-3 rounded-lg border p-3 hover:bg-accent transition-colors">

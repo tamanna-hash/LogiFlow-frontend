@@ -22,7 +22,7 @@ const CHANNELS = [
 const FAQS = [
   { q: "How do I track my shipment?",          a: "Use our public tracking tool at /track — enter your tracking number for live status updates." },
   { q: "How long does delivery take?",         a: "Standard: 2-4 days. Express: 1-2 days. Same Day: within the same city zone on the same day." },
-  { q: "How do I cancel a shipment?",          a: "Log in to your dashboard and cancel before a courier is assigned. Cancellations after assignment are not guaranteed." },
+  { q: "How do I cancel a shipment?",          a: "Log in to your dashboard and cancel before a rider is assigned. Cancellations after assignment are not guaranteed." },
   { q: "What payment methods are supported?",  a: "bKash and Stripe (card payments). All payments are verified server-side." },
 ];
 

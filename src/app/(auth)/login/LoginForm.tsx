@@ -18,7 +18,7 @@ import { loginSchema, type LoginFormValues } from "@/lib/validations/auth";
 // All use the password: Demo@LogiFlow2026
 const DEMO_ACCOUNTS = [
   { role: "Customer",    email: "customer1@demo.logiflow.app", password: "Demo@LogiFlow2026" },
-  { role: "Courier",     email: "courier1@demo.logiflow.app",  password: "Demo@LogiFlow2026" },
+  { role: "Rider",       email: "courier1@demo.logiflow.app",  password: "Demo@LogiFlow2026" },
   { role: "Hub Manager", email: "hub.dhaka@demo.logiflow.app", password: "Demo@LogiFlow2026" },
   { role: "Operations",  email: "ops@demo.logiflow.app",       password: "Demo@LogiFlow2026" },
   { role: "Admin",       email: "admin@demo.logiflow.app",     password: "Demo@LogiFlow2026" },

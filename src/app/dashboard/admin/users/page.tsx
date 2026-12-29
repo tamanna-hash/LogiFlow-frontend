@@ -66,7 +66,7 @@ export default function AdminUsersPage() {
           <SelectContent>
             <SelectItem value="all">All roles</SelectItem>
             <SelectItem value="CUSTOMER">Customer</SelectItem>
-            <SelectItem value="COURIER">Courier</SelectItem>
+            <SelectItem value="COURIER">Rider</SelectItem>
             <SelectItem value="HUB_MANAGER">Hub Manager</SelectItem>
             <SelectItem value="OPERATIONS_MANAGER">Operations Manager</SelectItem>
             <SelectItem value="ADMIN">Admin</SelectItem>

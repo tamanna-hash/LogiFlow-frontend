@@ -113,7 +113,7 @@ export default function HubShipmentDetailPage({ params }: { params: Promise<{ id
             onClick={() => { setShowAssign(!showAssign); setShowTransfer(false); }}
           >
             <Truck className="mr-2 size-4" />
-            Assign courier for delivery
+            Assign rider for delivery
           </Button>
         )}
         {canTransfer && (
@@ -129,22 +129,22 @@ export default function HubShipmentDetailPage({ params }: { params: Promise<{ id
       {/* Assign courier for delivery */}
       {showAssign && (
         <Card>
-          <CardHeader className="pb-3"><CardTitle className="text-base">Assign courier for delivery</CardTitle></CardHeader>
+          <CardHeader className="pb-3"><CardTitle className="text-base">Assign rider for delivery</CardTitle></CardHeader>
           <form onSubmit={assignForm.handleSubmit(handleAssign)}>
             <CardContent className="space-y-4">
               {couriers.length === 0 ? (
                 <p className="text-sm text-muted-foreground text-center py-2">
-                  No available couriers at your hub. Set a courier as available first.
+                  No available riders at your hub. Set a rider as available first.
                 </p>
               ) : (
-                <FormField label="Courier" htmlFor="deliveryCourier" error={assignForm.formState.errors.courierProfileId?.message} required>
+                <FormField label="Rider" htmlFor="deliveryCourier" error={assignForm.formState.errors.courierProfileId?.message} required>
                   <Controller
                     control={assignForm.control}
                     name="courierProfileId"
                     render={({ field }) => (
                       <Select value={field.value} onValueChange={field.onChange}>
                         <SelectTrigger id="deliveryCourier">
-                          <SelectValue placeholder="Select available courier" />
+                          <SelectValue placeholder="Select available rider" />
                         </SelectTrigger>
                         <SelectContent>
                           {couriers.map((c) => (

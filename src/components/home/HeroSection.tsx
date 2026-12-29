@@ -13,7 +13,7 @@ const PARTNERS = [
 ];
 
 const TRUST_ITEMS = [
-  { icon: <CheckCircle className="size-3.5 text-emerald-500" />, text: "Verified Couriers" },
+  { icon: <CheckCircle className="size-3.5 text-emerald-500" />, text: "Verified Riders" },
   { icon: <Shield className="size-3.5 text-blue-500" />,         text: "Secure Payments" },
   { icon: <Clock className="size-3.5 text-amber-500" />,         text: "Same-Day Delivery" },
   { icon: <Star className="size-3.5 text-orange-500 fill-orange-500" />, text: "4.8 Rated" },
@@ -70,7 +70,7 @@ export function HeroSection() {
           <HeroReveal delay={0.32}>
             <p className="mt-5 text-sm sm:text-base text-muted-foreground max-w-xl leading-relaxed">
               LogiFlow is Bangladesh&apos;s intelligent courier platform — real-time tracking,
-              verified couriers, hub-to-hub logistics, and seamless payments in one place.
+              verified riders, hub-to-hub logistics, and seamless payments in one place.
             </p>
           </HeroReveal>
 

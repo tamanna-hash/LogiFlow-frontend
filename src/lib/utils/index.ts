@@ -55,7 +55,7 @@ export function formatRelativeTime(dateStr: string): string {
 export const SHIPMENT_STATUS_LABELS: Record<ShipmentStatus, string> = {
   CREATED: "Created",
   PICKUP_REQUESTED: "Pickup Requested",
-  ASSIGNED: "Courier Assigned",
+  ASSIGNED: "Rider Assigned",
   PICKED_UP: "Picked Up",
   AT_ORIGIN_HUB: "At Origin Hub",
   IN_TRANSIT: "In Transit",
@@ -115,6 +115,9 @@ export const COURIER_AVAILABILITY_LABELS: Record<CourierAvailability, string> = 
   UNAVAILABLE: "Unavailable",
   ON_DELIVERY: "On Delivery",
 };
+
+// Alias for user-facing display
+export const RIDER_AVAILABILITY_LABELS = COURIER_AVAILABILITY_LABELS;
 
 export const ASSIGNMENT_STATUS_LABELS: Record<AssignmentStatus, string> = {
   ACTIVE: "Active",

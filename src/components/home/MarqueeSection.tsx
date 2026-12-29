@@ -5,7 +5,7 @@ const MARQUEE_ITEMS: { icon: React.ComponentType<{ className?: string }>; label:
   { icon: Package,      label: "Real-Time Tracking" },
   { icon: Shield,       label: "Secure Payments" },
   { icon: Truck,        label: "Nationwide Coverage" },
-  { icon: CheckCircle,  label: "Verified Couriers" },
+  { icon: CheckCircle,  label: "Verified Riders" },
   { icon: BarChart3,    label: "Full Visibility" },
   { icon: CreditCard,   label: "bKash & Card" },
   { icon: Warehouse,    label: "Hub Management" },

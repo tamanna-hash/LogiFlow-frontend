@@ -42,7 +42,7 @@ export default function OperationsCouriersPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader title="Courier Management" description="View and manage all couriers." />
+      <PageHeader title="Rider Management" description="View and manage all riders." />
 
       <div className="flex flex-col sm:flex-row gap-3">
         <form onSubmit={(e) => { e.preventDefault(); updateParam("search", searchInput || null); }} className="flex flex-1 gap-2">

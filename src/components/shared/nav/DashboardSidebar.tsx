@@ -14,7 +14,7 @@ import { LogiFlowLogo } from "@/components/shared/LogiFlowLogo";
 
 const ROLE_LABELS: Record<Role, string> = {
   CUSTOMER: "Customer",
-  COURIER: "Courier",
+  COURIER: "Rider",
   HUB_MANAGER: "Hub Manager",
   OPERATIONS_MANAGER: "Operations",
   ADMIN: "Admin",

@@ -5,10 +5,10 @@ import { SectionReveal, StaggerReveal, StaggerChild } from "@/components/home/Se
 const FEATURES = [
   { icon: <Globe className="size-5" />,      title: "Nationwide Reach",    desc: "Hub network covering every division of Bangladesh" },
   { icon: <Clock className="size-5" />,      title: "Flexible Delivery",   desc: "From urgent same-day to scheduled recurring shipments" },
-  { icon: <RefreshCcw className="size-5" />, title: "Easy Returns",        desc: "Simple return initiation with quick courier logistics" },
+  { icon: <RefreshCcw className="size-5" />, title: "Easy Returns",        desc: "Simple return initiation with quick rider logistics" },
   { icon: <BarChart3 className="size-5" />,  title: "Built for Business",  desc: "Role-based dashboards for operators, hubs, and admin" },
   { icon: <TrendingUp className="size-5" />, title: "Highly Rated",        desc: "Trusted for reliability and customer satisfaction" },
-  { icon: <Lock className="size-5" />,       title: "Verified Couriers",   desc: "Background-checked couriers with live availability" },
+  { icon: <Lock className="size-5" />,       title: "Verified Riders",   desc: "Background-checked riders with live availability" },
 ];
 
 const AVATAR_COLORS = ["bg-blue-400","bg-emerald-400","bg-amber-400","bg-rose-400","bg-violet-400"];

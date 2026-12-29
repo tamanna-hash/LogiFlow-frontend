@@ -36,7 +36,7 @@ const SERVICES = [
     badgeColor: "bg-amber-500/20 text-amber-500 border-amber-500/30",
     color: "from-amber-500 to-orange-500",
     desc: "Priority handling and faster transit. Ideal for time-sensitive shipments.",
-    features: ["Priority courier assignment", "Real-time status updates", "Dedicated courier handling", "Proof of delivery"],
+    features: ["Priority rider assignment", "Real-time status updates", "Dedicated rider handling", "Proof of delivery"],
     time: "1-2 days",
   },
   {
@@ -69,7 +69,7 @@ const PARCEL_TYPES = [
 ];
 
 const WHY_ITEMS = [
-  { icon: <Shield className="size-6" />,      title: "Verified Couriers",  desc: "Every courier is background-checked" },
+  { icon: <Shield className="size-6" />,      title: "Verified Riders",  desc: "Every rider is background-checked" },
   { icon: <CheckCircle className="size-6" />, title: "Real-Time Tracking", desc: "Live updates at every stage" },
   { icon: <Truck className="size-6" />,       title: "Nationwide Network", desc: "Covering all 8 divisions" },
   { icon: <Zap className="size-6" />,         title: "Instant Pricing",    desc: "Transparent, no hidden fees" },

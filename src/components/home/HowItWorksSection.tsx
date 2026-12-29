@@ -12,7 +12,7 @@ const STEPS = [
   {
     num: "02",
     title: "Pickup",
-    desc: "A verified courier is assigned and picks up your parcel from your specified address.",
+    desc: "A verified rider is assigned and picks up your parcel from your specified address.",
   },
   {
     num: "03",

@@ -6,7 +6,7 @@ const FACTOR_LABELS: Record<RiskFactorCode, string> = {
   FAILED_DELIVERY_ATTEMPT_1:  "1 failed delivery",
   FAILED_DELIVERY_ATTEMPT_2:  "2 failed deliveries",
   FAILED_DELIVERY_ATTEMPT_MAX:"Max delivery attempts",
-  COURIER_NOT_ACCEPTED:       "Courier not accepted",
+  COURIER_NOT_ACCEPTED:       "Rider not accepted",
   MULTIPLE_HUB_TRANSFERS:     "Multiple hub transfers",
 };
 

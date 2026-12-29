@@ -69,7 +69,7 @@ export default function OperationsShipmentDetailPage({ params }: { params: Promi
 
       <div className="flex flex-wrap gap-2">
         <Button variant="outline" size="sm" onClick={() => setShowStatusForm(!showStatusForm)}>Update status</Button>
-        {canAssign && <Button size="sm" onClick={() => setShowAssignForm(!showAssignForm)}>Assign courier</Button>}
+        {canAssign && <Button size="sm" onClick={() => setShowAssignForm(!showAssignForm)}>Assign rider</Button>}
         {shipment.status === "DELIVERY_FAILED" && (
           <Button variant="outline" size="sm" onClick={() => initiateReturn({ id, reason: "Return initiated by operations manager" })}>
             Initiate return
@@ -115,15 +115,15 @@ export default function OperationsShipmentDetailPage({ params }: { params: Promi
 
       {showAssignForm && (
         <Card>
-          <CardHeader className="pb-3"><CardTitle className="text-base">Assign courier</CardTitle></CardHeader>
+          <CardHeader className="pb-3"><CardTitle className="text-base">Assign rider</CardTitle></CardHeader>
           <form onSubmit={assignForm.handleSubmit((vals) => {
             assign({ shipmentId: id, courierProfileId: vals.courierProfileId as string, type: vals.type as string }, { onSuccess: () => setShowAssignForm(false) });
           })}>
             <CardContent className="space-y-4">
-              <FormField label="Courier" htmlFor="courier" error={assignForm.formState.errors.courierProfileId?.message as string} required>
+              <FormField label="Rider" htmlFor="courier" error={assignForm.formState.errors.courierProfileId?.message as string} required>
                 <Controller control={assignForm.control} name="courierProfileId" render={({ field }) => (
                   <Select value={field.value as string} onValueChange={field.onChange}>
-                    <SelectTrigger><SelectValue placeholder="Select available courier" /></SelectTrigger>
+                    <SelectTrigger><SelectValue placeholder="Select available rider" /></SelectTrigger>
                     <SelectContent>
                       {couriers.map(c => (
                         <SelectItem key={c.id} value={c.id}>{c.user.firstName} {c.user.lastName} — {c.hub?.name ?? "No hub"}</SelectItem>

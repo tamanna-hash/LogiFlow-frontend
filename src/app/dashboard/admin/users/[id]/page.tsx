@@ -91,7 +91,7 @@ export default function AdminUserDetailPage({ params }: { params: Promise<{ id: 
                   <SelectTrigger id="roleSelect"><SelectValue /></SelectTrigger>
                   <SelectContent>
                     <SelectItem value="CUSTOMER">Customer</SelectItem>
-                    <SelectItem value="COURIER">Courier</SelectItem>
+                    <SelectItem value="COURIER">Rider</SelectItem>
                     <SelectItem value="HUB_MANAGER">Hub Manager</SelectItem>
                     <SelectItem value="OPERATIONS_MANAGER">Operations Manager</SelectItem>
                     <SelectItem value="ADMIN">Admin</SelectItem>
@@ -117,7 +117,7 @@ export default function AdminUserDetailPage({ params }: { params: Promise<{ id: 
           </CardHeader>
           <CardContent className="space-y-4">
             <p className="text-sm text-muted-foreground">
-              Assign this courier to a hub so they appear in assignment dropdowns and can be dispatched by hub managers.
+              Assign this rider to a hub so they appear in assignment dropdowns and can be dispatched by hub managers.
             </p>
             {user.courierProfile?.hubId ? (
               <div className="flex items-center justify-between rounded-lg border p-3">

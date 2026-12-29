@@ -95,7 +95,7 @@ const NAV_ITEMS: Record<Role, NavItem[]> = {
       icon: <Package className="size-4" />,
     },
     {
-      label: "Couriers",
+      label: "Riders",
       href: "/dashboard/hub/couriers",
       icon: <Truck className="size-4" />,
     },
@@ -132,7 +132,7 @@ const NAV_ITEMS: Record<Role, NavItem[]> = {
       icon: <ClipboardList className="size-4" />,
     },
     {
-      label: "Couriers",
+      label: "Riders",
       href: "/dashboard/operations/couriers",
       icon: <Truck className="size-4" />,
     },
