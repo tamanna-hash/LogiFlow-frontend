@@ -61,7 +61,7 @@ export function HowItWorksSection() {
                     )}
                   </div>
                   <h4 className="font-bold mb-2">{step.title}</h4>
-                  <p className="text-xs text-muted-foreground leading-relaxed">{step.desc}</p>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{step.desc}</p>
                 </div>
               </StaggerChild>
             ))}

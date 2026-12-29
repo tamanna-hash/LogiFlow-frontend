@@ -66,7 +66,7 @@ export function ServicesSection() {
                   {s.icon}
                 </div>
                 <h3 className="text-base font-bold mb-2">{s.label}</h3>
-                <p className="text-sm text-muted-foreground flex-1">{s.desc}</p>
+                <p className="text-base text-muted-foreground flex-1">{s.desc}</p>
                 <div className="mt-5 flex items-center justify-between">
                   <span className="text-xs font-semibold text-primary">{s.cta}</span>
                   <span className="flex size-7 items-center justify-center rounded-full bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-200">

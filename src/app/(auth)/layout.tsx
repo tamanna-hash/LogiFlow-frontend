@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Package } from "lucide-react";
 import { APP_NAME } from "@/config";
+import { LogiFlowLogo } from "@/components/shared/LogiFlowLogo";
 import { ThemeToggle } from "@/components/shared/ThemeToggle";
 
 export default function AuthLayout({
@@ -13,8 +13,7 @@ export default function AuthLayout({
       {/* Header */}
       <header className="flex h-14 items-center justify-between px-6 border-b bg-background/80 backdrop-blur">
         <Link href="/" className="flex items-center gap-2 font-bold text-primary">
-          <Package className="size-5" aria-hidden="true" />
-          {APP_NAME}
+          <LogiFlowLogo size={32} showText={true} />
         </Link>
         <ThemeToggle />
       </header>

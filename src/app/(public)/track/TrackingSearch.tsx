@@ -64,7 +64,7 @@ export function TrackingSearch() {
               </div>
             </CardHeader>
             <CardContent>
-              <dl className="grid grid-cols-2 gap-3 text-sm">
+              <dl className="grid grid-cols-2 gap-3 text-base">
                 <div>
                   <dt className="text-muted-foreground">Delivery type</dt>
                   <dd className="font-medium">{DELIVERY_TYPE_LABELS[data.deliveryType]}</dd>
@@ -113,14 +113,14 @@ export function TrackingSearch() {
                           }`}
                         />
                       </span>
-                      <p className="text-sm font-medium">
+                      <p className="text-base font-medium">
                         {SHIPMENT_STATUS_LABELS[event.status] ?? event.status}
                       </p>
-                      <p className="text-xs text-muted-foreground">{event.description}</p>
+                      <p className="text-sm text-muted-foreground">{event.description}</p>
                       {event.location && (
-                        <p className="text-xs text-muted-foreground inline-flex items-center gap-1"><MapPin className="size-3" /> {event.location}</p>
+                        <p className="text-sm text-muted-foreground inline-flex items-center gap-1"><MapPin className="size-3" /> {event.location}</p>
                       )}
-                      <p className="text-xs text-muted-foreground mt-0.5">
+                      <p className="text-sm text-muted-foreground mt-0.5">
                         {formatDateTime(event.createdAt)}
                       </p>
                     </li>
@@ -135,7 +135,7 @@ export function TrackingSearch() {
       {!data && !isError && !isLoading && (
         <div className="flex flex-col items-center py-10 text-center text-muted-foreground">
           <Package className="size-12 mb-3 opacity-30" aria-hidden="true" />
-          <p className="text-sm">Enter a tracking number above to see shipment status.</p>
+          <p className="text-base">Enter a tracking number above to see shipment status.</p>
         </div>
       )}
     </div>

@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { Package, Phone, Mail, MapPin, ChevronRight, Globe } from "lucide-react";
+import { Phone, Mail, MapPin, ChevronRight, Globe } from "lucide-react";
 import { PublicNav } from "@/components/shared/nav/PublicNav";
 import { APP_NAME } from "@/config";
+import { LogiFlowLogo } from "@/components/shared/LogiFlowLogo";
 
 function Footer() {
   return (
@@ -10,9 +11,8 @@ function Footer() {
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 mb-12">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-2 font-bold text-lg mb-4">
-              <Package className="size-5 text-primary" />
-              {APP_NAME}
+            <div className="mb-4">
+              <LogiFlowLogo size={48} showText={true} />
             </div>
             <p className="text-sm text-sidebar-foreground/60 leading-relaxed">
               Bangladesh&apos;s trusted courier and logistics management platform — fast, trackable, reliable.

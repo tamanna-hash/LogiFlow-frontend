@@ -59,7 +59,7 @@ export default function ContactPage() {
                   </div>
                   <h3 className="font-bold mb-1">{c.title}</h3>
                   <p className="font-medium text-primary">{c.detail}</p>
-                  <p className="text-sm text-muted-foreground mt-1">{c.sub}</p>
+                  <p className="text-base text-muted-foreground mt-1">{c.sub}</p>
                 </CardContent>
               </Card>
             ))}
@@ -78,7 +78,7 @@ export default function ContactPage() {
             {FAQS.map((faq) => (
               <div key={faq.q} className="rounded-xl border bg-card p-6 hover:border-primary/30 transition-colors">
                 <h4 className="font-semibold mb-2">{faq.q}</h4>
-                <p className="text-sm text-muted-foreground">{faq.a}</p>
+                <p className="text-base text-muted-foreground">{faq.a}</p>
               </div>
             ))}
           </div>

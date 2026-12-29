@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { X, Package } from "lucide-react";
+import { X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { DashboardNav } from "./DashboardNav";
@@ -10,6 +10,7 @@ import type { Role } from "@/types";
 import { APP_NAME } from "@/config";
 import { cn } from "@/lib/utils";
 import { Badge } from "@/components/ui/badge";
+import { LogiFlowLogo } from "@/components/shared/LogiFlowLogo";
 
 const ROLE_LABELS: Record<Role, string> = {
   CUSTOMER: "Customer",
@@ -50,19 +51,18 @@ export function DashboardSidebar({ isOpen, onClose }: DashboardSidebarProps) {
         aria-label="Sidebar navigation"
       >
         {/* Header */}
-        <div className="flex h-14 items-center justify-between px-4 border-b">
+        <div className="flex h-14 items-center justify-between px-4 border-b gap-2">
           <Link
             href="/"
-            className="flex items-center gap-2 font-bold text-primary"
+            className="flex items-center gap-2 font-bold text-primary shrink-0"
             onClick={onClose}
           >
-            <Package className="size-5" aria-hidden="true" />
-            {APP_NAME}
+            <LogiFlowLogo size={28} showText={true} />
           </Link>
           <Button
             variant="ghost"
             size="icon"
-            className="lg:hidden"
+            className="lg:hidden shrink-0"
             onClick={onClose}
             aria-label="Close sidebar"
           >

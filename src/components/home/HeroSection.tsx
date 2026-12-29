@@ -165,7 +165,7 @@ export function HeroSection() {
       </div>
 
       {/* Partner strip */}
-      <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6">
+      {/* <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6">
         <div className="rounded-2xl border border-border bg-card/80 px-6 py-5">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-xs font-semibold text-muted-foreground uppercase tracking-widest whitespace-nowrap shrink-0">
@@ -183,7 +183,7 @@ export function HeroSection() {
             </div>
           </div>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 }

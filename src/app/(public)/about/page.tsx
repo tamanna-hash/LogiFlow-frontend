@@ -75,7 +75,7 @@ export default function AboutPage() {
               <div key={item.title} className="rounded-2xl border bg-card p-6 hover:shadow-lg hover:-translate-y-0.5 transition-all">
                 <div className={`inline-flex size-11 items-center justify-center rounded-xl ${item.bg} text-white mb-4`}>{item.icon}</div>
                 <h4 className="font-bold text-sm mb-1">{item.title}</h4>
-                <p className="text-xs text-muted-foreground">{item.desc}</p>
+                <p className="text-sm text-muted-foreground">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -95,7 +95,7 @@ export default function AboutPage() {
               <div key={v.title} className="rounded-2xl border bg-card p-6 hover:shadow-md hover:border-primary/30 transition-all">
                 <div className="flex size-10 items-center justify-center rounded-lg bg-primary/10 text-primary mb-4">{v.icon}</div>
                 <h3 className="font-bold mb-2">{v.title}</h3>
-                <p className="text-sm text-muted-foreground">{v.desc}</p>
+                <p className="text-base text-muted-foreground">{v.desc}</p>
               </div>
             ))}
           </div>
@@ -134,7 +134,7 @@ export default function AboutPage() {
           <p className="mt-4 text-sidebar-foreground/70">Create your free account and start shipping today.</p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button size="lg" asChild className="px-8 rounded-xl"><Link href="/register">Get Started Free</Link></Button>
-            <Button size="lg" variant="outline" asChild className="px-8 rounded-xl border-white/20 text-sidebar-foreground hover:bg-white/10"><Link href="/contact">Contact Us <ArrowRight className="ml-2 size-4" /></Link></Button>
+            <Button size="lg" variant="outline" asChild className="px-8 rounded-xl border-sidebar-foreground/20 bg-transparent text-sidebar-foreground hover:bg-sidebar-foreground/10 hover:text-white"><Link href="/contact">Contact Us <ArrowRight className="ml-2 size-4" /></Link></Button>
           </div>
         </div>
       </section>

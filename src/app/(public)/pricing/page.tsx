@@ -145,7 +145,7 @@ export default function PricingPage() {
                   <div className="bg-card p-8 flex-1 flex flex-col">
                     <ul className="space-y-3 flex-1">
                       {plan.features.map((f) => (
-                        <li key={f} className="flex items-center gap-2.5 text-sm">
+                        <li key={f} className="flex items-center gap-2.5 text-base">
                           <CheckCircle className="size-4 text-primary shrink-0" />
                           {f}
                         </li>
@@ -198,7 +198,7 @@ export default function PricingPage() {
                       </div>
                       <div>
                         <p className="font-semibold text-sm">{step.label}</p>
-                        <p className="text-sm text-muted-foreground">{step.desc}</p>
+                        <p className="text-base text-muted-foreground">{step.desc}</p>
                       </div>
                     </div>
                   </StaggerChild>
@@ -208,7 +208,7 @@ export default function PricingPage() {
           </SectionReveal>
 
           <SectionReveal delay={0.2}>
-            <div className="rounded-xl border border-primary/30 bg-primary/5 p-5 flex gap-3 text-sm">
+            <div className="rounded-xl border border-primary/30 bg-primary/5 p-5 flex gap-3 text-base">
               <Zap className="size-5 shrink-0 mt-0.5 text-primary" />
               <p className="text-muted-foreground">
                 Exact pricing rules are configured by the platform administrator and may vary by route. To get the exact price for your shipment, use the pricing calculator during shipment creation.

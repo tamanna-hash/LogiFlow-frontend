@@ -1,11 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <!-- Background circle -->
-  <circle cx="32" cy="32" r="32" fill="#2563eb"/>
+  <!-- Background -->
+  <rect width="64" height="64" rx="12" fill="#2563eb"/>
   
-  <!-- Package box icon -->
-  <path d="M32 16L44 22V38L32 44L20 38V22L32 16Z" fill="white" opacity="0.9"/>
-  <path d="M32 16V28M32 28L20 22M32 28L44 22M32 28V44" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  
-  <!-- Arrow (logistics flow) -->
-  <path d="M48 32L54 32M54 32L51 29M54 32L51 35" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Package box with dynamic arrows (white version for Apple icon) -->
+  <g transform="translate(32, 32)">
+    <!-- Box -->
+    <path
+      d="M-10,-7 L10,-7 L10,7 L-10,7 Z M-10,-7 L0,-12 L10,-7 M0,-12 L0,12 M-10,7 L0,12 M10,7 L0,12"
+      stroke="white"
+      stroke-width="2.5"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    
+    <!-- Circular arrows -->
+    <g opacity="0.95">
+      <!-- Top arrow -->
+      <path
+        d="M-15,-10 Q-20,-15 -15,-20 Q-10,-23 -5,-20"
+        stroke="#60a5fa"
+        stroke-width="2"
+        fill="none"
+        stroke-linecap="round"
+      />
+      <path d="M-5,-20 L-7.5,-22.5 M-5,-20 L-7.5,-17.5" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" />
+      
+      <!-- Right arrow -->
+      <path
+        d="M15,0 L23,0 M23,0 L20,2.5 M23,0 L20,-2.5"
+        stroke="#60a5fa"
+        stroke-width="2.2"
+        fill="none"
+        stroke-linecap="round"
+      />
+      
+      <!-- Bottom arrow -->
+      <path
+        d="M15,10 Q20,15 15,20 Q10,23 5,20"
+        stroke="#60a5fa"
+        stroke-width="2"
+        fill="none"
+        stroke-linecap="round"
+      />
+      <path d="M5,20 L7.5,22.5 M5,20 L7.5,17.5" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" />
+    </g>
+  </g>
 </svg>

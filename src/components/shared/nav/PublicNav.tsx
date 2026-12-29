@@ -3,13 +3,14 @@
 import Link from "next/link";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
-import { Package, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/shared/ThemeToggle";
 import { useAuthStore } from "@/lib/auth";
 import { getRoleDashboardPath } from "@/lib/auth";
 import { cn } from "@/lib/utils";
 import { APP_NAME } from "@/config";
+import { LogiFlowLogo } from "@/components/shared/LogiFlowLogo";
 import type { Role } from "@/types";
 
 const NAV_LINKS = [
@@ -37,8 +38,7 @@ export function PublicNav() {
           href="/"
           className="flex items-center gap-2 font-bold text-primary"
         >
-          <Package className="size-5" aria-hidden="true" />
-          {APP_NAME}
+          <LogiFlowLogo size={32} showText={true} />
         </Link>
 
         {/* Desktop links */}

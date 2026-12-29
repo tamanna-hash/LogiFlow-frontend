@@ -17,6 +17,7 @@ import { PageHeader } from "@/components/shared/PageHeader";
 import { useCreateShipment, useZones, useCalculatePrice } from "@/features/shipments/hooks";
 import { createShipmentSchema, type CreateShipmentFormValues } from "@/lib/validations/shipment";
 import { formatCurrency } from "@/lib/utils";
+import { BANGLADESH_CITIES } from "@/lib/constants/cities";
 import type { PriceBreakdown } from "@/types";
 
 const STEPS = [
@@ -34,9 +35,7 @@ export function CreateShipmentWizard() {
   const { mutate: calcPrice, isPending: isCalcPending } = useCalculatePrice();
   const { data: zonesData } = useZones({ isActive: true, limit: 100 });
   const zones = zonesData?.zones ?? [];
-  const cities = Array.from(
-    new Set(zones.map((z) => z.hub?.city).filter((c): c is string => Boolean(c)))
-  ).sort();
+  const cities = BANGLADESH_CITIES;
 
   // Use unknown to bridge the resolver type mismatch caused by Zod's .default() types
   const form = useForm<CreateShipmentFormValues>({
