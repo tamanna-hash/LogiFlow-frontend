@@ -16,7 +16,7 @@
 
 | Resource | URL |
 |----------|-----|
-| 🌐 **Live App** | [https://logiflow-hash.vercel.app](https://logiflow-hash.vercel.app) |
+| 🌐 **Live App** | [https://logiflow-delivery.vercel.app](https://logiflow-delivery.vercel.app) |
 | 🛠️ **Backend API** | [https://logiflow-backend-ai0r.onrender.com/api/v1](https://logiflow-backend-ai0r.onrender.com/api/v1) |
 | 📖 **API Docs** | [Postman Collection](https://documenter.getpostman.com/view/49731960/2sBYAxPV15) |
 | 🐙 **GitHub** | [LogiFlow Repository](https://github.com/tamanna-hash/LogiFlow) |
