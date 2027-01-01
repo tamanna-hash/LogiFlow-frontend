@@ -6,7 +6,7 @@ export const API_URL =
 export const APP_URL =
   process.env.NODE_ENV === "development"
     ? "http://localhost:3000"
-    : process.env.NEXT_PUBLIC_APP_URL ?? "https://logiflow-hash.vercel.app";
+    : process.env.NEXT_PUBLIC_APP_URL ?? "https://logiflow-delivery.vercel.app";
 
 export const APP_NAME = "LogiFlow";
 export const APP_DESCRIPTION =

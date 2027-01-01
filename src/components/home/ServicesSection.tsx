@@ -3,7 +3,7 @@ import { Package, Zap, Clock, Globe, ArrowRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { SectionReveal, StaggerReveal, StaggerChild } from "@/components/home/SectionReveal";
 
-const SITE_URL = "https://logiflow-hash.vercel.app";
+const SITE_URL = "https://logiflow-delivery.vercel.app";
 
 const SERVICES = [
   {
