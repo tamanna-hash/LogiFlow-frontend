@@ -15,6 +15,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { FormField } from "@/components/shared/FormField";
 import { ShipmentStatusBadge, PaymentStatusBadge } from "@/components/shared/StatusBadge";
 import { ErrorState } from "@/components/shared/ErrorState";
+import { DeliveryAttempts } from "@/components/shipments/DeliveryAttempts";
 import { useShipment } from "@/features/shipments/hooks";
 import { useUpdateOperationsShipmentStatus, useCreateAssignment, useCouriers } from "@/features/couriers/hooks";
 import { useCancelShipment, useInitiateReturn } from "@/features/shipments/hooks";
@@ -168,6 +169,10 @@ export default function OperationsShipmentDetailPage({ params }: { params: Promi
           </dl>
         </CardContent>
       </Card>
+
+      {shipment.deliveryAttempts && shipment.deliveryAttempts.length > 0 && (
+        <DeliveryAttempts attempts={shipment.deliveryAttempts} />
+      )}
     </div>
   );
 }

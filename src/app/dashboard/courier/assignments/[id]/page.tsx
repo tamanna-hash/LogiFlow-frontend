@@ -15,6 +15,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Input } from "@/components/ui/input";
 import { FormField } from "@/components/shared/FormField";
 import { AssignmentStatusBadge, ShipmentStatusBadge } from "@/components/shared/StatusBadge";
+import { DeliveryAttempts } from "@/components/shipments/DeliveryAttempts";
 import { useAssignments, useAcceptAssignment, useRejectAssignment, useConfirmPickup, useRecordDelivery, useRecordDeliveryFailed } from "@/features/couriers/hooks";
 import { formatDateTime } from "@/lib/utils";
 
@@ -178,6 +179,10 @@ export default function AssignmentDetailPage({ params }: { params: Promise<{ id:
           </dl>
         </CardContent>
       </Card>
+
+      {s.deliveryAttempts && s.deliveryAttempts.length > 0 && (
+        <DeliveryAttempts attempts={s.deliveryAttempts} />
+      )}
 
       {/* Reject Dialog */}
       {showRejectDialog && (

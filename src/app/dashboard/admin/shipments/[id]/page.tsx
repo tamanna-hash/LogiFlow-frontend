@@ -10,6 +10,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ShipmentStatusBadge, PaymentStatusBadge } from "@/components/shared/StatusBadge";
 import { ErrorState } from "@/components/shared/ErrorState";
 import { ShipmentTimeline } from "@/app/dashboard/customer/shipments/[id]/ShipmentTimeline";
+import { DeliveryAttempts } from "@/components/shipments/DeliveryAttempts";
 import { useShipment } from "@/features/shipments/hooks";
 import { formatCurrency, formatDate, PARCEL_TYPE_LABELS } from "@/lib/utils";
 
@@ -75,6 +76,10 @@ export default function AdminShipmentDetailPage({ params }: { params: Promise<{ 
           </dl>
         </CardContent>
       </Card>
+
+      {shipment.deliveryAttempts && shipment.deliveryAttempts.length > 0 && (
+        <DeliveryAttempts attempts={shipment.deliveryAttempts} />
+      )}
 
       <ShipmentTimeline shipmentId={id} />
     </div>

@@ -48,6 +48,8 @@ export type DeliveryFailureReason =
   | "DAMAGED_IN_TRANSIT"
   | "OTHER";
 
+export type DeliveryAttemptStatus = "SUCCESS" | "FAILED" | "PENDING";
+
 export type NotificationType =
   | "SHIPMENT_CREATED"
   | "PAYMENT_COMPLETED"
@@ -148,6 +150,23 @@ export interface ShipmentItem {
   parcelType: ParcelType;
 }
 
+export interface DeliveryAttempt {
+  id: string;
+  attemptNumber: number;
+  status: DeliveryAttemptStatus;
+  failureReason?: DeliveryFailureReason | null;
+  notes?: string | null;
+  proofImageUrl?: string | null;
+  attemptedAt: string;
+  deliveredAt?: string | null;
+  courierProfile: {
+    user: {
+      firstName: string;
+      lastName: string;
+    };
+  };
+}
+
 export interface ShipmentListItem {
   id: string;
   trackingNumber: string;
@@ -186,6 +205,7 @@ export interface ShipmentDetail extends ShipmentListItem {
   originZone?: { name: string; code: string } | null;
   destinationZone?: { name: string; code: string } | null;
   currentHub?: { name: string; city: string } | null;
+  deliveryAttempts?: DeliveryAttempt[];
 }
 
 export interface TrackingEvent {
@@ -328,6 +348,7 @@ export interface CourierAssignment {
     recipientAddress: string;
     recipientCity: string;
     recipientPhone: string;
+    deliveryAttempts?: DeliveryAttempt[];
   };
 }
 

@@ -15,6 +15,7 @@ import { ErrorState } from "@/components/shared/ErrorState";
 import { ShipmentStatusBadge, PaymentStatusBadge, DeliveryTypeBadge } from "@/components/shared/StatusBadge";
 import { FormField } from "@/components/shared/FormField";
 import { ShipmentTimeline } from "./ShipmentTimeline";
+import { DeliveryAttempts } from "@/components/shipments/DeliveryAttempts";
 import { useShipment } from "@/features/shipments/hooks";
 import { useCancelShipment, useRequestPickup } from "@/features/shipments/hooks";
 import { useInitiateBkashPayment, useInitiateStripeCheckout } from "@/features/payments/hooks";
@@ -258,6 +259,11 @@ export function ShipmentDetailView({ id }: { id: string }) {
           )}
         </CardContent>
       </Card>
+
+      {/* Delivery Attempts */}
+      {shipment.deliveryAttempts && shipment.deliveryAttempts.length > 0 && (
+        <DeliveryAttempts attempts={shipment.deliveryAttempts} />
+      )}
 
       {/* Timeline */}
       <ShipmentTimeline shipmentId={id} />

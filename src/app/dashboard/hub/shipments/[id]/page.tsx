@@ -17,6 +17,7 @@ import { FormField } from "@/components/shared/FormField";
 import { ShipmentStatusBadge } from "@/components/shared/StatusBadge";
 import { ErrorState } from "@/components/shared/ErrorState";
 import { ConfirmDialog } from "@/components/shared/ConfirmDialog";
+import { DeliveryAttempts } from "@/components/shipments/DeliveryAttempts";
 import { useShipment } from "@/features/shipments/hooks";
 import { useCreateTransfer, useHubDestinations } from "@/features/hubs/hooks";
 import { useCouriers, useCreateAssignment, useUpdateOperationsShipmentStatus } from "@/features/couriers/hooks";
@@ -213,6 +214,11 @@ export default function HubShipmentDetailPage({ params }: { params: Promise<{ id
           </dl>
         </CardContent>
       </Card>
+
+      {/* Delivery Attempts */}
+      {shipment.deliveryAttempts && shipment.deliveryAttempts.length > 0 && (
+        <DeliveryAttempts attempts={shipment.deliveryAttempts} />
+      )}
 
       {/* Confirm mark as received */}
       <ConfirmDialog
