@@ -465,7 +465,7 @@ export function CreateShipmentWizard() {
               </div>
 
               <div className="rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-800">
-                After creating, you will need to pay via bKash before pickup can be arranged.
+                After creating, you will need to pay via bKash or stripe before pickup can be arranged.
               </div>
             </CardContent>
           </Card>
