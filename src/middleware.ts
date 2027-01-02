@@ -49,8 +49,12 @@ export function middleware(request: NextRequest) {
   const isProtected = PROTECTED_PREFIXES.some((p) => pathname.startsWith(p));
   const isAuthOnly = AUTH_ONLY_ROUTES.some((r) => pathname.startsWith(r));
 
-  // Redirect unauthenticated users away from protected pages
-  if (isProtected && !accessToken) {
+  // Payment pages are protected but handle their own auth client-side
+  // (Stripe redirects here before cookies can be set)
+  const isPaymentPage = pathname.startsWith("/payment/");
+
+  // Redirect unauthenticated users away from protected pages (except payment pages)
+  if (isProtected && !accessToken && !isPaymentPage) {
     const returnTo = encodeURIComponent(pathname);
     const loginUrl = new URL(`/login?returnTo=${returnTo}`, request.url);
     return NextResponse.redirect(loginUrl);
